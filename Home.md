@@ -19,7 +19,7 @@ You can load the data from file:
 ... or from memory:
 
     String memoryBuffer = file_load("C:\myModel.m15")
-    model.FromFile(memoryBuffer)
+    model.FromMemory(memoryBuffer)
 
 To draw the model later, it is as simple as calling:
 
